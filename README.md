@@ -92,9 +92,17 @@ http://localhost:8501
 3. Disk Utilization
 4. Disk I/O Monitoring
 5. Network Monitoring
+<img width="904" height="420" alt="image" src="https://github.com/user-attachments/assets/d5e45fdc-3948-495c-890c-5790c50724a1" />
+<img width="866" height="412" alt="image" src="https://github.com/user-attachments/assets/3debf3de-3cd2-4a6b-a5c6-114747f501a4" />
+
 6. Historical Resource Usage
+<img width="923" height="432" alt="image" src="https://github.com/user-attachments/assets/2348d2b8-8df3-4672-b444-fa712e470103" />
+<img width="887" height="383" alt="image" src="https://github.com/user-attachments/assets/790313b7-e382-4180-ad6f-8ebe4e962e2e" />
+
 7. Resource History Table
 8. Historical Data Download
+<img width="914" height="422" alt="image" src="https://github.com/user-attachments/assets/aa4fbd6b-2c64-42b5-9d27-818069d94190" />
+
 
 ## 💡 Project Outcomes
 
