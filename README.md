@@ -61,4 +61,59 @@ python -m venv venv
 
 ### 4. Activate the virtual environment
 
-**Windows
+**Windows:**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
+streamlit run app.py
+```
+
+### 7. Open in your browser
+
+```text
+http://localhost:8501
+```
+
+## 📊 Dashboard Modules
+
+1. System Information
+2. CPU and Memory Utilization
+3. Disk Utilization
+4. Disk I/O Monitoring
+5. Network Monitoring
+6. Historical Resource Usage
+7. Resource History Table
+8. Historical Data Download
+
+## 💡 Project Outcomes
+
+- Provides real-time visibility into system resource utilization.
+- Helps identify high CPU and memory consumption.
+- Tracks disk and network activity.
+- Maintains historical resource usage records.
+- Provides downloadable reports for performance analysis.
+
+## ⚠️ Deployment Note
+
+When hosted on Streamlit Community Cloud, system resource readings represent the hosting environment rather than the user's personal computer.
+
+## 👩‍💻 Author
+
+**Rihana Shaik**
+
+GitHub: [thaslimaan6-tech](https://github.com/thaslimaan6-tech)
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
