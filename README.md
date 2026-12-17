@@ -110,7 +110,7 @@ When hosted on Streamlit Community Cloud, system resource readings represent the
 
 ## 👩‍💻 Author
 
-**Rihana Shaik**
+**Shaik Asliman Thaslimaan**
 
 GitHub: [thaslimaan6-tech](https://github.com/thaslimaan6-tech)
 
